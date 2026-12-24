@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Archivo:wght@400;500;600&family=Archivo+Narrow:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body data-page="home">
 <div class="wrap">
 
 <header class="hub-mast">
@@ -24,6 +24,23 @@
   <p class="deck">Every person here has two sides. Two lines are traced here — one that crossed an ocean and one that has stayed in Kansas since at least 1880 — and both are kept to the same standard: nothing is asserted without a source, and where the evidence stops, the page says so.</p>
   <div class="forword"><b>For the family.</b> Compiled for Michael Spaeny and for every Spaeny who wants to know where the name came from — and, from here on, where the other half came from too. Anything you know that isn't here can be sent in, and will be folded in. Where something is a guess, it says so.</div>
 </header>
+
+<section id="find" data-no-notes>
+  <div class="sec-head">
+    <h2><label for="find-name">Find someone in the family</label></h2>
+    <p>Type any part of a name, or a year.</p>
+  </div>
+  <input id="find-name" class="find" type="search" autocomplete="off" placeholder="Kroeker, Opal, 1925 …">
+  <ul id="find-results" class="results" aria-live="polite"></ul>
+</section>
+
+<section id="recent" data-no-notes hidden>
+  <div class="sec-head">
+    <p class="eyebrow">Just added</p>
+    <h2>From the family</h2>
+  </div>
+  <ul id="recent-notes" class="results wide"></ul>
+</section>
 
 <section id="lines">
   <div class="sec-head">
@@ -77,43 +94,43 @@
   <div class="sec-head">
     <p class="eyebrow">At a glance</p>
     <h2>The family tree</h2>
-    <p>Four generations back from Michael and Twila. Red marks the Spaeny line, which <a href="/spaeny#lineage">continues back</a> to Illgau. Gold marks Twila's side. Thomas Clune and Sima Doty raised Viola Clune and may not be her parents.</p>
+    <p>Four generations back from Michael and Twila. Red marks the Spaeny line, which <a href="/spaeny#lineage">continues back</a> to Illgau. Gold marks Twila's side. Choose a name to read about that person. Thomas Clune and Sima Doty raised Viola Clune and may not be her parents.</p>
   </div>
   <div class="ped-wrap" tabindex="0" role="region" aria-label="Family tree chart"><div class="ped">
 <div class="ph" style="grid-column:1;grid-row:1">Michael &amp; Twila</div>
-<div class="pc pa ln" style="grid-column:1;grid-row:2/span 8"><div><b>Michael Spaeny</b></div></div>
-<div class="pc ma" style="grid-column:1;grid-row:10/span 8"><div><b>Twila Kroeker</b></div></div>
+<div class="pc pa ln" style="grid-column:1;grid-row:2/span 8"><a href="/spaeny#p-michael-craig-spaeny"><b>Michael Spaeny</b></a></div>
+<div class="pc ma" style="grid-column:1;grid-row:10/span 8"><a href="/kroeker#p-twila-may-kroeker"><b>Twila Kroeker</b></a></div>
 <div class="ph" style="grid-column:2;grid-row:1">Their parents</div>
-<div class="pc pa ln" style="grid-column:2;grid-row:2/span 4"><div><b>Donald Spaeny</b><span>1925–2011</span></div></div>
-<div class="pc pa" style="grid-column:2;grid-row:6/span 4"><div><b>Alberta Humphrey</b><span>1929–2013</span></div></div>
-<div class="pc ma" style="grid-column:2;grid-row:10/span 4"><div><b>Bueford Kroeker</b><span>1916–1993</span></div></div>
-<div class="pc ma" style="grid-column:2;grid-row:14/span 4"><div><b>Opal Newburn</b><span>1923–2018</span></div></div>
+<div class="pc pa ln" style="grid-column:2;grid-row:2/span 4"><a href="/spaeny#p-donald-kenneth-spaeny"><b>Donald Spaeny</b><span>1925–2011</span></a></div>
+<div class="pc pa" style="grid-column:2;grid-row:6/span 4"><a href="/spaeny#p-alberta-j-humphrey-spaeny"><b>Alberta Humphrey</b><span>1929–2013</span></a></div>
+<div class="pc ma" style="grid-column:2;grid-row:10/span 4"><a href="/kroeker#p-bueford-lewis-kroeker"><b>Bueford Kroeker</b><span>1916–1993</span></a></div>
+<div class="pc ma" style="grid-column:2;grid-row:14/span 4"><a href="/kroeker#p-opal-mae-newburn"><b>Opal Newburn</b><span>1923–2018</span></a></div>
 <div class="ph" style="grid-column:3;grid-row:1">Their grandparents</div>
-<div class="pc pa ln" style="grid-column:3;grid-row:2/span 2"><div><b>Ernest Spaeny</b><span>1893–1964</span></div></div>
-<div class="pc pa" style="grid-column:3;grid-row:4/span 2"><div><b>Ora Runkle</b><span>1906–1973 or 87</span></div></div>
-<div class="pc pa" style="grid-column:3;grid-row:6/span 2"><div><b>Wilbur Humphrey</b><span>1896–1970</span></div></div>
-<div class="pc pa" style="grid-column:3;grid-row:8/span 2"><div><b>Ruby Sherrill</b><span>1900–1959</span></div></div>
-<div class="pc ma" style="grid-column:3;grid-row:10/span 2"><div><b>Charlie Kroeker</b><span>1891–1948</span></div></div>
-<div class="pc ma" style="grid-column:3;grid-row:12/span 2"><div><b>Mary Ione Seaman</b><span>1898–1986</span></div></div>
-<div class="pc ma" style="grid-column:3;grid-row:14/span 2"><div><b>Leroy Newburn</b><span>1900–1972</span></div></div>
-<div class="pc ma" style="grid-column:3;grid-row:16/span 2"><div><b>Viola Clune</b><span>1903–1980</span></div></div>
+<div class="pc pa ln" style="grid-column:3;grid-row:2/span 2"><a href="/spaeny#p-ernest-columbus-spaeny"><b>Ernest Spaeny</b><span>1893–1964</span></a></div>
+<div class="pc pa" style="grid-column:3;grid-row:4/span 2"><a href="/spaeny#p-ora-catherine-runkle-spaeny"><b>Ora Runkle</b><span>1906–1973 or 87</span></a></div>
+<div class="pc pa" style="grid-column:3;grid-row:6/span 2"><a href="/spaeny#p-wilbur-john-humphrey"><b>Wilbur Humphrey</b><span>1896–1970</span></a></div>
+<div class="pc pa" style="grid-column:3;grid-row:8/span 2"><a href="/spaeny#p-ruby-emma-sherrill-humphrey"><b>Ruby Sherrill</b><span>1900–1959</span></a></div>
+<div class="pc ma" style="grid-column:3;grid-row:10/span 2"><a href="/kroeker#p-charles-alford-kroeker"><b>Charlie Kroeker</b><span>1891–1948</span></a></div>
+<div class="pc ma" style="grid-column:3;grid-row:12/span 2"><a href="/kroeker#p-charlie-kroeker"><b>Mary Ione Seaman</b><span>1898–1986</span></a></div>
+<div class="pc ma" style="grid-column:3;grid-row:14/span 2"><a href="/kroeker#p-leroy-walter-newburn"><b>Leroy Newburn</b><span>1900–1972</span></a></div>
+<div class="pc ma" style="grid-column:3;grid-row:16/span 2"><a href="/kroeker#p-viola-mae-clune"><b>Viola Clune</b><span>1903–1980</span></a></div>
 <div class="ph" style="grid-column:4;grid-row:1">Their great-grandparents</div>
-<div class="pc pa ln" style="grid-column:4;grid-row:2/span 1"><div><b>Karl Anton Späni</b><span>Charles Spaeny, 1861–1939</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:3/span 1"><div><b>Sophia Fuhlendorf</b><span>1857–1914</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:4/span 1"><div><b>Albert Runkle</b><span>1886–1957</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:5/span 1"><div><b>Catherine Wennet</b><span>1874–1929</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:6/span 1"><div><b>Charles Humphrey</b><span>dates unknown</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:7/span 1"><div><b>Mary Masters</b><span>dates unknown</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:8/span 1"><div><b>Thomas Sherrill</b><span>1873–1940</span></div></div>
-<div class="pc pa" style="grid-column:4;grid-row:9/span 1"><div><b>Agnes Ruble</b><span>1878–1941</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:10/span 1"><div><b>Abraham Kroeker</b><span>1840 or 45–1915</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:11/span 1"><div><b>Christina Werrback</b><span>1851–1945</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:12/span 1"><div><b>Ed Seaman</b><span>probably 1860–1937</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:13/span 1"><div><b>Iona McCain</b><span>dates unknown</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:14/span 1"><div><b>Ira Newburn</b><span>1878 or 80–1952 or 50</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:15/span 1"><div><b>Alice Hamilton</b><span>1885–1965</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:16/span 1"><div><b>Thomas Clune</b><span>1860–1940 · raised Viola</span></div></div>
-<div class="pc ma" style="grid-column:4;grid-row:17/span 1"><div><b>Sima Doty</b><span>1871–1949 · raised Viola</span></div></div>
+<div class="pc pa ln" style="grid-column:4;grid-row:2/span 1"><a href="/spaeny#p-karl-anton-spani"><b>Karl Anton Späni</b><span>Charles Spaeny, 1861–1939</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:3/span 1"><a href="/spaeny#p-karl-anton-spani"><b>Sophia Fuhlendorf</b><span>1857–1914</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:4/span 1"><a href="/spaeny#p-albert-richard-runkle"><b>Albert Runkle</b><span>1886–1957</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:5/span 1"><a href="/spaeny#p-catherine-ann-wennet-runkle"><b>Catherine Wennet</b><span>1874–1929</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:6/span 1"><a href="/spaeny#p-wilbur-john-humphrey"><b>Charles Humphrey</b><span>dates unknown</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:7/span 1"><a href="/spaeny#p-wilbur-john-humphrey"><b>Mary Masters</b><span>dates unknown</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:8/span 1"><a href="/spaeny#p-thomas-oliver-sherrill"><b>Thomas Sherrill</b><span>1873–1940</span></a></div>
+<div class="pc pa" style="grid-column:4;grid-row:9/span 1"><a href="/spaeny#p-thomas-oliver-sherrill"><b>Agnes Ruble</b><span>1878–1941</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:10/span 1"><a href="/kroeker#p-abraham-kroeker"><b>Abraham Kroeker</b><span>1840 or 45–1915</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:11/span 1"><a href="/kroeker#p-christina-werrback-kroeker"><b>Christina Werrback</b><span>1851–1945</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:12/span 1"><a href="/kroeker#p-ed-seaman"><b>Ed Seaman</b><span>probably 1860–1937</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:13/span 1"><a href="/kroeker#p-iona-eliza-mccain-seaman"><b>Iona McCain</b><span>dates unknown</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:14/span 1"><a href="/kroeker#p-ira-otis-newburn"><b>Ira Newburn</b><span>1878 or 80–1952 or 50</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:15/span 1"><a href="/kroeker#p-alice-hamilton-newburn"><b>Alice Hamilton</b><span>1885–1965</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:16/span 1"><a href="/kroeker#p-thomas-charles-clune-sr-sina-m"><b>Thomas Clune</b><span>1860–1940 · raised Viola</span></a></div>
+<div class="pc ma" style="grid-column:4;grid-row:17/span 1"><a href="/kroeker#p-thomas-charles-clune-sima-matilda-doty"><b>Sima Doty</b><span>1871–1949 · raised Viola</span></a></div>
 </div></div>
 </section>
 
@@ -139,8 +156,10 @@
     <h2>How to add what you know</h2>
   </div>
   <div class="contribute">
-    <h3>Send what you know to Shawn</h3>
-    <p>This record is maintained, not finished. Anything you know — a correction, a story, a name that's missing, a photograph you have — send it to <a href="mailto:shawn@jetstreamsys.com?subject=Spaeny%20family%20record">shawn@jetstreamsys.com</a>, and it will be checked against the records and folded into the next version. Nothing here is beyond revision; the whole point of grading each generation by evidence is so that the family can see exactly where its memory is needed most.</p>
+    <h3>Add it here, or send it to Shawn</h3>
+    <p class="if-notes">You can write on this site. Beside every person and section is a button, <b>Comment or add to this</b>. For anyone or anything not on the site yet, use the button below. No account is needed, only your name.</p>
+    <div data-notes-open></div>
+    <p>Photographs and scans go by email to <a href="mailto:shawn@jetstreamsys.com?subject=Spaeny%20family%20record">shawn@jetstreamsys.com</a>, and so can anything else. It will all be checked against the records and folded into the next version. Nothing here is beyond revision; the whole point of grading each generation by evidence is so that the family can see exactly where its memory is needed most.</p>
     <div class="wants">
       <div><b>The 1880 census for Butler County</b>One page on FamilySearch, free with a login. It gives the birthplaces of Abraham and Johanna Kroeker and of their parents — and settles whether this family is Mennonite. Anyone with an account could pull it in ten minutes.</div>
       <div><b>Bueford Kroeker's obituary</b>May 1993, the <i>Hutchinson News</i>. It should name his parents and turn the generation above him from a submitted tree into fact. The single most useful document either line is missing.</div>
@@ -159,5 +178,6 @@
 </footer>
 
 </div>
+<script src="/assets/site.js"></script>
 </body>
 </html>

@@ -14,6 +14,7 @@ const http = require("http");
 const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
+const notes = require("./notes");
 
 const PORT = process.env.PORT || 3000;
 const ROOT = path.join(__dirname, "public");
@@ -26,13 +27,19 @@ const PASSWORD = process.env.SITE_PASSWORD || "";
 const ON_RAILWAY = Object.keys(process.env).some((k) => k.startsWith("RAILWAY_"));
 const digest = (s) => crypto.createHash("sha256").update(s).digest();
 
-function allowed(req) {
-  if (!PASSWORD) return true;
+// EDITOR_PASSWORD is Shawn's own: it opens the site too, and signing in with it
+// adds the buttons that remove a note or mark it as dealt with.
+const EDITOR_PASSWORD = process.env.EDITOR_PASSWORD || "";
+const same = (a, b) => crypto.timingSafeEqual(digest(a), digest(b));
+
+// Who is asking: "family", "editor", or null for nobody we know.
+function visitor(req) {
   const m = /^Basic (.+)$/i.exec(req.headers.authorization || "");
-  if (!m) return false;
-  const pair = Buffer.from(m[1], "base64").toString("utf8");
+  const pair = m ? Buffer.from(m[1], "base64").toString("utf8") : "";
   const given = pair.slice(pair.indexOf(":") + 1);
-  return crypto.timingSafeEqual(digest(given), digest(PASSWORD));
+  if (EDITOR_PASSWORD && given && same(given, EDITOR_PASSWORD)) return "editor";
+  if (!PASSWORD || (given && same(given, PASSWORD))) return "family";
+  return null;
 }
 
 const TYPES = {
@@ -118,10 +125,6 @@ a{color:#39687A}@media(prefers-color-scheme:dark){body{background:#121714;color:
 
 http
   .createServer((req, res) => {
-    if (req.method !== "GET" && req.method !== "HEAD") {
-      return send(res, 405, "Method not allowed");
-    }
-
     // Some request targets ("//", "//x:99999999") are not parseable URLs. Bots
     // send them; an uncaught throw here would take the whole site down.
     let url;
@@ -134,9 +137,20 @@ http
     if (!PASSWORD && ON_RAILWAY) {
       return send(res, 503, "Not open yet: SITE_PASSWORD has not been set.");
     }
-    if (!allowed(req)) {
+    const who = visitor(req);
+    if (!who) {
       res.setHeader("WWW-Authenticate", 'Basic realm="Spaeny family record", charset="UTF-8"');
       return send(res, 401, "This site is for the family. Ask Shawn for the password.");
+    }
+
+    if (url.pathname === "/api/notes") {
+      return notes.handle(req, res, who === "editor").catch((err) => {
+        console.error("notes: " + err.message);
+        if (!res.headersSent) send(res, 500, "Server error");
+      });
+    }
+    if (req.method !== "GET" && req.method !== "HEAD") {
+      return send(res, 405, "Method not allowed");
     }
 
     const file = resolve(url.pathname);

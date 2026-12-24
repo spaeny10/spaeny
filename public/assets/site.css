@@ -38,9 +38,9 @@ img{max-width:100%}
   --glacier:#7DAFC0;--glacier-soft:#1B2A2F;--gold:#C9A24E;--gold-soft:#2E2716;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:3.4rem}
+html{font-size:112.5%;scroll-behavior:smooth;scroll-padding-top:4.2rem}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1040px;margin:0 auto;padding:0 var(--pad) 5rem}
 h1,h2,h3,h4{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0;line-height:1.15}
 p{margin:0}
@@ -389,9 +389,9 @@ figure{margin:0}
 .ped{display:grid;grid-template-columns:repeat(4,minmax(195px,1fr));grid-template-rows:auto repeat(16,minmax(3.1rem,auto));column-gap:1.1rem;min-width:860px}
 .ph{font-family:var(--util);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-bottom:.6rem}
 .pc{display:flex;align-items:center;padding:.2rem 0}
-.pc>div{width:100%;border:1px solid var(--rule);border-left:3px solid var(--glacier);background:var(--ground);padding:.35rem .65rem;line-height:1.3}
-.pc.ma>div{border-left-color:var(--gold)}
-.pc.ln>div{border-left-color:var(--schwyz);background:var(--schwyz-soft)}
+.pc>a{color:inherit;text-decoration:none;display:block;width:100%;border:1px solid var(--rule);border-left:3px solid var(--glacier);background:var(--ground);padding:.35rem .65rem;line-height:1.3}
+.pc.ma>a{border-left-color:var(--gold)}
+.pc.ln>a{border-left-color:var(--schwyz);background:var(--schwyz-soft)}
 .pc b{display:block;font-family:var(--display);font-weight:600;font-size:.98rem}
 .pc span{font-family:var(--util);font-size:.8rem;color:var(--muted)}
 @media (max-width:760px){
@@ -450,3 +450,53 @@ figure{margin:0}
 .flags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.3rem}
 .flags span{font-family:var(--util);font-size:.74rem;font-weight:600;padding:.2rem .5rem;border:1px solid var(--rule-strong);color:var(--ink-2)}
 @media (max-width:760px){.graves td.d{white-space:normal;min-width:7.5rem}.graves td.n{min-width:9rem}}
+
+/* ---- finding people, and notes from the family ---- */
+.pc>a:hover b{text-decoration:underline;text-underline-offset:3px}
+.pc>a:focus-visible{outline:2px solid var(--schwyz);outline-offset:2px}
+.sec-head h2 label{cursor:text}
+.find{width:100%;max-width:34rem;font:inherit;font-size:1.1rem;padding:.75rem .9rem;color:var(--ink);background:var(--surface);border:2px solid var(--rule-strong);border-radius:3px}
+.find:focus{outline:none;border-color:var(--glacier)}
+.results{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.4rem;max-width:34rem}
+.results.wide{max-width:none;margin:0}
+@media(min-width:760px){.results.wide{grid-template-columns:1fr 1fr;gap:.6rem}}
+.results a{display:grid;gap:.1rem;padding:.65rem .9rem;background:var(--surface);border:1px solid var(--rule);color:var(--ink);text-decoration:none;height:100%;align-content:start}
+.results a:hover{border-color:var(--ink-2)}
+.results a:hover b{text-decoration:underline;text-underline-offset:3px}
+.results b{font-family:var(--display);font-size:1.05rem;font-weight:600}
+.results span{font-family:var(--util);font-size:.84rem;color:var(--muted)}
+.results em{font-style:normal;font-size:.9rem;color:var(--ink-2);overflow-wrap:anywhere}
+.results .none{color:var(--muted)}
+.if-notes{display:none}
+.notes-on .if-notes{display:block}
+.notes{margin-top:.9rem;display:grid;gap:.7rem;justify-items:start;max-width:var(--measure)}
+section>.notes{margin-top:1.6rem}
+.note-toggle,.note-form button,.note-tools button{font:600 .86rem/1.3 var(--util);color:var(--glacier);background:transparent;border:1px solid var(--glacier);border-radius:3px;padding:.5rem .8rem;cursor:pointer;min-height:2.5rem}
+.note-toggle::before{content:"+ "}
+.note-toggle[aria-expanded="true"]::before{content:"– "}
+.note-toggle:hover{background:var(--glacier-soft)}
+.note-form button.primary{background:var(--glacier);color:var(--ground);padding:.6rem 1.6rem}
+.note-form button:disabled{opacity:.6;cursor:default}
+.note-panel{width:100%}
+.note-form{display:grid;gap:.9rem;padding:1.1rem;background:var(--surface);border:1px solid var(--rule-strong)}
+.note-form fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.note-form legend,.note-form p>label{display:block;font-size:.92rem;font-weight:600;color:var(--ink);padding:0;margin-bottom:.3rem}
+.note-form fieldset label{font-size:.95rem;padding:.2rem 0}
+.note-form p>input,.note-form textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:var(--ground);border:1px solid var(--rule-strong);border-radius:3px;padding:.55rem .65rem}
+.note-form textarea{resize:vertical}
+.note-form :is(input,textarea):focus-visible{outline:2px solid var(--glacier);outline-offset:1px}
+.note-actions{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}
+.note-actions span{font-size:.85rem;color:var(--muted)}
+.note-problem{color:var(--schwyz);font-size:.9rem}
+.note-problem:empty,.note-thanks:empty,.note-list:empty{display:none}
+.note-thanks{font-size:.92rem;color:var(--glacier);font-weight:600}
+.note-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;width:100%}
+.notes .note,.lineblock li .note,#other-notes .note{padding:.8rem 1rem;background:var(--glacier-soft);border:0;border-left:3px solid var(--glacier);display:grid;gap:.35rem}
+.note.done{opacity:.75}
+.note-head{display:flex;flex-wrap:wrap;gap:.1rem .7rem;align-items:baseline}
+.note .note-head b{font:600 .95rem var(--body);color:var(--ink)}
+.note-head span,.note-source{font-family:var(--util);font-size:.84rem;color:var(--muted)}
+.note-text{font-size:.96rem;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.note-tools{display:flex;flex-wrap:wrap;gap:.5rem}
+.note-tools button{padding:.25rem .6rem;min-height:0;font-size:.8rem}
+@media print{.notes .note-toggle,.note-panel,#find{display:none}}

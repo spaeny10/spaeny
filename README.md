@@ -29,7 +29,8 @@ research/
   spaeny-lineage-research.md    evidence base for the paternal line
   maternal-lineage-research.md  evidence base for the maternal Kroeker line
   donald-spaeny-service-record.md  Donald's WWII record, transcribed from his papers
-server.js               tiny zero-dependency static server
+server.js               tiny zero-dependency server: pages, the family password, notes
+notes.js                stores the notes relatives leave on the site
 CLAUDE.md               instructions for Claude Code when editing this project
 ```
 
@@ -71,6 +72,12 @@ Railway deploys from a GitHub repository and redeploys automatically on every pu
    **Before giving it an address, set the family password:** in the service, **Variables → New
    Variable**, name `SITE_PASSWORD`. Visitors can type any username. Until it is set, Railway
    serves only a "not open yet" message. Never put the password in a file in this repository.
+
+   **To let relatives leave notes, add a volume:** right-click the project canvas, create a volume,
+   connect it to this service and give it the mount path `/data`. Notes are kept there and survive
+   redeploys. Without a volume the note buttons stay hidden. Also set `EDITOR_PASSWORD`, a second
+   password only you know: signing in with it adds buttons to remove any note, or to mark it as
+   added to the page.
 
 3. **Give it a public address.** In the service: **Settings → Networking → Generate Domain**.
    You get a `*.up.railway.app` URL that works immediately — send that to your dad.

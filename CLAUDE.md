@@ -28,6 +28,9 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
   Read the relevant file before changing any name, date, place or relationship.
 - `server.js` — zero-dependency static server. Clean URLs, real 404s, `/health` for Railway.
   Paths are confined to `public/`. No changes needed to add a line.
+- `notes.js` — the notes relatives leave through the site (`/api/notes`). Append-only
+  `notes.jsonl` on the Railway volume; off on Railway when no volume is attached; `data/` locally,
+  which is gitignored. Never commit notes: they are relatives' words, and may name living people.
 - `railway.json`, `package.json` — deploy config. Node ≥ 18, `node server.js`.
 
 ## Editorial rules — these matter more than the code
@@ -88,6 +91,11 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
   FamilySearch or newspaper-archive login, which is why they were not reached from here. Note
   that Ancestry, Geni, FamilySearch, Find a Grave and the Bethel College wiki all block direct
   page retrieval; funeral-home sites and interment.net do not.
+- **Fold in a note from the site.** A note is a claim with a name on it, not a source by itself. Treat
+  it as family testimony, follow the next item, then have Shawn mark the note as added.
+  Notes are attached by section id or by the person's name (`#p-their-name`, made from the heading by
+  `site.js`). Renaming someone moves their notes to "Other notes on this page", and the family tree
+  on the hub links to those same ids, so update its links too.
 - **Fold in a family contribution** (a story, photo, correction): verify against the relevant
   `research/` file, update the line page, add the source to its `#sources`, and append a dated
   note to the research file.
