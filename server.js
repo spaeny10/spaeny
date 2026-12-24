@@ -11,12 +11,29 @@
 // starts working immediately, no change here.
 
 const http = require("http");
+const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 
 const PORT = process.env.PORT || 3000;
 const ROOT = path.join(__dirname, "public");
 const LINES = path.join(ROOT, "lines");
+
+// Shared family password, from the SITE_PASSWORD variable. Any username works.
+// On Railway a missing password locks the site rather than opening it, so a
+// forgotten variable never publishes the record. Locally, unset means open.
+const PASSWORD = process.env.SITE_PASSWORD || "";
+const ON_RAILWAY = Object.keys(process.env).some((k) => k.startsWith("RAILWAY_"));
+const digest = (s) => crypto.createHash("sha256").update(s).digest();
+
+function allowed(req) {
+  if (!PASSWORD) return true;
+  const m = /^Basic (.+)$/i.exec(req.headers.authorization || "");
+  if (!m) return false;
+  const pair = Buffer.from(m[1], "base64").toString("utf8");
+  const given = pair.slice(pair.indexOf(":") + 1);
+  return crypto.timingSafeEqual(digest(given), digest(PASSWORD));
+}
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -41,7 +58,7 @@ function send(res, status, body, type) {
     "Content-Type": type || "text/plain; charset=utf-8",
     // HTML is revalidated often so an edit shows up; fingerprint-free assets
     // get the same short window rather than a long one we can't bust.
-    "Cache-Control": status === 200 ? "public, max-age=300" : "no-store",
+    "Cache-Control": status === 200 ? (PASSWORD ? "private" : "public") + ", max-age=300" : "no-store",
     "X-Content-Type-Options": "nosniff",
   });
   res.end(body);
@@ -105,8 +122,22 @@ http
       return send(res, 405, "Method not allowed");
     }
 
-    const url = new URL(req.url, "http://localhost");
+    // Some request targets ("//", "//x:99999999") are not parseable URLs. Bots
+    // send them; an uncaught throw here would take the whole site down.
+    let url;
+    try {
+      url = new URL(req.url, "http://localhost");
+    } catch {
+      return send(res, 400, "Bad request");
+    }
     if (url.pathname === "/health") return send(res, 200, "ok");
+    if (!PASSWORD && ON_RAILWAY) {
+      return send(res, 503, "Not open yet: SITE_PASSWORD has not been set.");
+    }
+    if (!allowed(req)) {
+      res.setHeader("WWW-Authenticate", 'Basic realm="Spaeny family record", charset="UTF-8"');
+      return send(res, 401, "This site is for the family. Ask Shawn for the password.");
+    }
 
     const file = resolve(url.pathname);
 

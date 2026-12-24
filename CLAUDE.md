@@ -110,8 +110,12 @@ node server.js          # http://localhost:3000
 ## Deploying
 
 `git push` to **https://github.com/spaeny10/spaeny** (branch `main`, remote `origin` configured).
-Railway redeploys automatically once the project is connected — **that connection has not been
-made yet**; see step 2 of README.md.
+GitHub records one Railway deployment (7 Sep 2026, project "gentle-magic"), so a push may update a
+live site; see step 2 of README.md.
+
+**The deployed site is family-only** (Shawn's choice, 24 Dec 2026). `server.js` asks for the shared
+password in the `SITE_PASSWORD` variable, and on Railway it stays locked if that is unset. Never
+commit the password. The repository must also be private for this to mean anything.
 
 **The GitHub repository is public.** The site itself sets `robots: noindex` because it names
 living relatives, but the repo is indexed regardless. Shawn chose this knowingly on 7 Sep 2026.

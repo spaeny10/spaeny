@@ -4,8 +4,9 @@ A family history website, built one ancestral line at a time and graded by evide
 
 - **Paternal — the Späni–Spaeny line.** Eleven generations from Illgau, Canton Schwyz to Lyons
   and Hutchinson, Kansas.
-- **Maternal — the Kroeker line.** Four generations, all of them in Reno County, Kansas. Newer
-  and thinner than the paternal line, and the page says so plainly.
+- **Maternal — the Kroeker line.** Five generations, in Kansas since at least 1880
+  (Butler County first, then Hutchinson by 1884), and six on its Clune branch if one probable
+  link holds. Newer and thinner than the paternal line, and the page says so plainly.
 
 The two join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker, in Hutchinson.
 
@@ -63,7 +64,12 @@ Railway deploys from a GitHub repository and redeploys automatically on every pu
 2. **Create the Railway project.** At railway.app: **New Project → Deploy from GitHub repo**,
    authorise GitHub if asked, and pick `spaeny10/spaeny`. Railway reads `railway.json`, detects
    Node from `package.json`, and runs `node server.js`. First build takes a minute or two.
-   **This is the only step still outstanding.**
+   GitHub shows one Railway deployment from this repository, on
+   7 September 2026, so check your existing Railway projects before creating another.
+
+   **Before giving it an address, set the family password:** in the service, **Variables → New
+   Variable**, name `SITE_PASSWORD`. Visitors can type any username. Until it is set, Railway
+   serves only a "not open yet" message. Never put the password in a file in this repository.
 
 3. **Give it a public address.** In the service: **Settings → Networking → Generate Domain**.
    You get a `*.up.railway.app` URL that works immediately — send that to your dad.
@@ -95,8 +101,8 @@ railway domain
 Each line's page carries its own research plan, ranked by effort against payoff. The two that
 would move things furthest:
 
-- **Bueford Kroeker's obituary, May 1993, in the *Hutchinson News*.** It would name his parents
-  and turn the whole oldest Kroeker generation from a submitted tree into sourced fact. The
+- **Bueford Kroeker's obituary, May 1993, in the *Hutchinson News*.** It should name his
+  parents and turn generation 2 (Charles and Mary Emma) from a submitted tree into sourced fact. The
   single most valuable missing document on either line.
 - **Donald Spaeny's WD AGO 53-55 discharge certificate.** Boxes 32 and 33 name his campaigns and
   medals — the question the paternal line still cannot answer, because the master copy almost
@@ -121,7 +127,7 @@ Useful prompts:
 
 - "Aunt Reja sent a photo of Grandpa Donald in uniform — add it to the war section with her as the source."
 - "The discharge paper arrived. Box 32 says … and box 33 says … — update Donald's section and the research plan."
-- "Bueford's 1993 obituary names his parents as … — update the Kroeker line and re-grade generation 1."
+- "Bueford's 1993 obituary names his parents as … — update the Kroeker line and re-grade generation 2."
 - "The Staatsarchiv Schwyz sent the Späni arms. Here's the blazon: … Replace the placeholder shield."
 
 ## Cost

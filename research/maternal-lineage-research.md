@@ -4,7 +4,8 @@ Opened 7 September 2026 for Shawn Spaeny (shawn@jetstreamsys.com). First researc
 same day, from Shawn's own account of the line plus published obituaries and cemetery records.
 
 Read `research/README.md` first — the evidence grades and the four rules apply to this line
-exactly as they apply to the paternal one. **This line is four generations deep and young.**
+exactly as they apply to the paternal one. **This line is five generations deep and young**
+*(first written as four; the second pass below added Abraham and Johanna Kroeker)*.
 It is not, and should not be made to look like, the eleven-generation Spaeny line.
 
 ## The starting facts
@@ -50,7 +51,8 @@ assuming is the whole method. Here they agree.
 | Leroy Newburn | unknown | named as Opal's father in her obituary |
 | Viola Mae Clune | 30 May 1903 – 21 Mar 1980 | **documented** — Find a Grave 37856031, Memorial Park Cemetery, Hutchinson, plot Eastlawn 252 1-A |
 
-Viola Mae Clune's 1903 birth is currently **the earliest documented date on this line**.
+Viola Mae Clune's 1903 birth was, at the first pass, **the earliest documented date on this line**
+*(superseded: now 28 August 1860, Thomas Charles Clune Sr. — see "Revised line" below)*.
 Charles Alford Kroeker (1891) is earlier but rests on a submitted tree with no document.
 
 ## The two keystone documents
@@ -97,7 +99,8 @@ Merle, Rex, Cletis. Two predeceased Jerry.
 ## Where the two lines meet
 
 - **Michael Craig Spaeny** (Gen 10 of the Späni–Spaeny line) married **Twila May Kroeker** in
-  **1975**. Their son Shawn is Gen 11 on the paternal line and Gen 4 on this one.
+  **1975**. Their son Shawn is Gen 11 on the paternal line and Gen 5 on this one
+  *(first written as Gen 4, before the second pass added a generation)*.
 - Both families were in **Hutchinson, Reno County, Kansas** at the time. The Spaenys arrived
   there in 1948; the Kroekers and Newburns were already there — Opal was born in Hutchinson in
   1923, and her mother is buried there.
@@ -398,3 +401,34 @@ headstone). Earliest date on record of any kind: 4 March 1821, graded probable.
   Mary Wells (Kroeker) 1884–1957 — all user-submitted, no image seen.
 - MLA Biograph Wiki, "Kroeker, Klaas (1860–1942)"; GAMEO, "Bethel Mennonite Church (Inman)".
 - Wikipedia, "Werbach" (Main-Tauber-Kreis) — toponym only.
+
+---
+
+## Page corrections — 24 December 2026
+
+`public/lines/kroeker.html` was checked against this file. No genealogical fact changed; these
+were labels and arithmetic on the page that disagreed with the "Revised line" table above.
+
+- **Graves register, one generation too far back (relationships are to Shawn):** Opal
+  great-grandmother → grandmother; Bueford great-grandfather → grandfather; Jerry great-uncle →
+  uncle; Viola great-great-grandmother → great-grandmother; Thomas Clune Sr.
+  great-great-great-grandfather → great-great-grandfather.
+- **Generation numbers left over from the first pass:** Bueford and Opal's household Gen 2 → Gen 3;
+  the generation Bueford's obituary would document (his parents) 1 → 2.
+- **Counts and gaps:** the 2018 and 2022 obituaries "twenty years apart" → "just over three years
+  apart"; graves "ten … plus one" → "nine … plus one" (the register has ten rows); Butler County
+  (Jan 1880) to Hutchinson (Nov 1884) "within four years" → "within five years".
+
+## Consistency corrections — 24 December 2026
+
+No new research; the file, `README.md` and the hub were brought into line with "Revised line".
+
+- Generation count in this file's introduction: said **four**, now **five**. Shawn's place on this
+  line: said **Gen 4**, now **Gen 5**. Both predated the second pass.
+- Earliest documented date: the first-pass note naming Viola Mae Clune (1903) is now marked
+  superseded by Thomas Charles Clune Sr. (28 August 1860).
+- `README.md` said "four generations, all of them in Reno County". Now five, in Kansas since at
+  least 1880: Henry Kroeker's January 1880 birth was in Butler County (submitted tree).
+- The hub said this line "never left the county". Now "has stayed in Kansas since at least 1880".
+- The hub said Bueford's 1993 obituary would prove two generations. It should name his parents,
+  which is generation 2 only; Abraham and Johanna would still need their own record.

@@ -227,3 +227,10 @@ tree-only. What follows concerns background facts and the actionability of the r
 - The Cailee Spaeny section had no navigation entry and was unreachable from the nav bar.
 - `CONTACT_EMAIL` was still an unreplaced placeholder in the contribute section; set to
   shawn@jetstreamsys.com.
+
+## Consistency correction — 24 December 2026
+
+No new research. The September pass moved the masthead from 1658 to 1774 but missed the timeline
+on the same page, which still called Leonard Karl's 28 June 1658 birth "the earliest firm date on
+the line". That row now says the date comes from a submitted tree with no document behind it, and
+the 1774 row (Johann Werner, gen 5, Swiss church books) carries "the earliest documented date".
