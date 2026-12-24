@@ -495,3 +495,8 @@ Source: the same family papers (see `spaeny-lineage-research.md`). Family accoun
 4. Ira Newburn 1880–1950 (papers) or 1878–1952 (stone). Ed Seaman d. "1928?" (papers) or 1937 (stone).
 5. Henry Werrback "started Schlitz Brewing Co." (papers) — contradicted by published brewery histories.
 6. Sina M. Clune is "Sima Matilda Doty", b. 1875, in the papers; the stone has Sina M., b. 1871.
+
+**Hutchinson births, settled 24 December 2026.** Shawn confirmed directly that Shawn and Twila were both
+born in Hutchinson. With Charles and Bueford (trees and family papers), that makes four of the five
+Kroeker generations, so the hub and the Kroeker page say so again. This replaces the trimmed wording
+noted above.
