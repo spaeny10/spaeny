@@ -139,7 +139,11 @@ In a 1944 US infantry regiment, companies A–D are 1st Battalion, E–H are 2nd
 2. Honorable Discharge certificate, 6 Jun 1946
 3. Divisional general orders page with the Bronze Star citation, marked RESTRICTED
 4. Veteran History form — *has home address and phone; not published*
-5. Handwritten post-war account
+5. Handwritten post-war account — *published cropped, without his handwritten name*
 6. Studio portrait, album page titled "The War Years"
 7. Snapshot: "This is my pet" (machine gun)
 8. Framed display case: patches, badges, dog tag, five medals, sharpshooter badge, ribbon bars, motor vehicle permit. *The small discharge copy in the case shows his signature and thumbprint; both are blurred in the published photo.*
+
+**Added 24 December 2026:** two close-ups of the display case and the handwritten post-war page, from Shawn's
+phone photos of 9 September 2026. The close-up with the Victory Medal is cropped above the papers at the foot
+of the case. The phone originals carry GPS coordinates: publish only copies with the metadata removed.

@@ -288,3 +288,17 @@ documented date; the canton's population, the Balmis, road, church and cable-car
 September against the commune and the Historical Dictionary of Switzerland; the Kroeker relationship
 labels; Henry H. Spaeny's Army record. Illgau–Hutchinson was recomputed at about 8,090 km, so the
 earlier 6,900 km was wrong. The Tannroda sentence was re-read on armydivs.com and matches.
+
+## Restored after the December merge (24 December 2026)
+
+The December merge replaced much of the September page's wording with a shorter rewrite, and some
+supported facts were lost with it. They are back: the names of Andreas's three sons, details for
+generations 4 to 8, the Three Kings chapel and first pastor, eleven timeline rows, the commune
+register's date and its lack of any Thurgau entry, the Charles/Karl Anton name story, the 1973 fire
+figures, migration details and research leads. Not restored, because the audit above removed them or
+a later find replaced them: Charles "spent the early 1920s" in Los Angeles, most children born in
+Brooklyn, "founding" families, motives for leaving, and the plan for finding Donald's unit, which his
+own discharge answered.
+
+Added at the same time: full dates for Agnes Ruble and Sarah Honeycutt from Alberta's sheet, and
+pictures of the five family sheets. Two sheets name a living relative, whose name is blurred.
