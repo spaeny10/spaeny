@@ -432,3 +432,13 @@ No new research; the file, `README.md` and the hub were brought into line with "
 - The hub said this line "never left the county". Now "has stayed in Kansas since at least 1880".
 - The hub said Bueford's 1993 obituary would prove two generations. It should name his parents,
   which is generation 2 only; Abraham and Johanna would still need their own record.
+
+## Claims trimmed to the evidence — 24 December 2026
+
+No new research.
+
+- "Four of [five generations] born in Hutchinson", on the hub and the Kroeker page: now names only
+  Charles and Bueford, both on submitted trees. No birthplace is recorded here for Twila or Shawn.
+- Leroy Newburn "named in three obituaries": now two, Opal's and Ruby's.
+- "Three of the four obituaries" from one funeral home: now four from Elliott Mortuary (Donald 2011,
+  Opal 2018, Ruby 2020, Jerry 2022). Tommy Clune Jr.'s 1973 obituary is not credited to Elliott.

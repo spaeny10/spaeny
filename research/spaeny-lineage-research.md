@@ -76,7 +76,7 @@ Donald's obituary: "Mark A. Spaeny and wife **Reja** of **Springfield, Mo.**" Wi
 
 **Why it matters practically:** Mark's Springfield household contains nine of Donald's descendants, making it the largest concentration anywhere and the most likely place Donald's discharge certificate, medals, photographs and service stories came to rest. Highest-priority interview target for the WWII question above.
 
-**Loose end:** Donald's 2011 obituary counts nine grandchildren in total, which sits awkwardly against Cailee being the seventh of nine siblings on her own. Funeral-home counts are often approximate, but if the obituary is accurate the household's nine may include step- or adopted children — worth knowing either way.
+**Loose end:** Donald's 2011 obituary counts nine grandchildren in total, which sits awkwardly against Cailee being the seventh of nine siblings on her own. Funeral-home counts are often approximate.
 
 Also: Donald's son **Matthew Jay "Matt" Spaeny, 1964–2015** (per Find a Grave), so Matthew has since died.
 
@@ -234,3 +234,9 @@ No new research. The September pass moved the masthead from 1658 to 1774 but mis
 on the same page, which still called Leonard Karl's 28 June 1658 birth "the earliest firm date on
 the line". That row now says the date comes from a submitted tree with no document behind it, and
 the 1774 row (Johann Werner, gen 5, Swiss church books) carries "the earliest documented date".
+
+**Also corrected the same day, no new research.** The page said five generations "were born and
+married" at Illgau, and that the family farmed there "for five generations". The table above shows
+three born there (gens 4, 5 and 6) and the page's marriage entries show three married there (gens 3,
+4 and 5). An unsupported guess about living relatives was removed from the Cailee Spaeny section
+and from this file.
