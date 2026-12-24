@@ -9,7 +9,8 @@ if it's here with a hedge, the hedge goes on the site too.
 | File | Line | State |
 |---|---|---|
 | `spaeny-lineage-research.md` | Paternal — Späni–Spaeny, Illgau SZ → Kansas | 11 generations traced; gens 1–4 unproven |
-| `maternal-lineage-research.md` | Maternal — Kroeker, Kansas | 5 generations traced (6 via Clune); gens 1–2 tree-only |
+| `maternal-lineage-research.md` | Maternal — Kroeker, Kansas | 5 generations traced (6 via Clune); gen 1 partly sourced, gen 2 tree-only |
+| `donald-spaeny-service-record.md` | Donald K. Spaeny, WWII | Documented from his own papers |
 
 One file per line. When a new line is added, add a file and a row here.
 
@@ -27,7 +28,7 @@ not how likely the claim feels.
 
 **Four rules on top of the grades.**
 
-1. Nothing here has been checked against an original document image. Every citation is an index
+1. Apart from Donald's Army papers, nothing here has been checked against an original document image. Every citation is an index
    entry, and index entries carry transcription errors. Say so on the page.
 2. "Probably" means probably. The hedge stays until a record removes it.
 3. Living people stay thin — names and towns, nothing more.

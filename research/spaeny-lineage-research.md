@@ -46,6 +46,10 @@ Illgau & Rickenbach SZ (1685–1813) → Steinen SZ → Altnau TG (1860) → Wei
 
 ## Donald Kenneth Spaeny — WWII
 
+> **Superseded 24 December 2026.** The family found his discharge, Bronze Star citation, medals and a
+> handwritten account. The full record is in `donald-spaeny-service-record.md`. What follows is the
+> September position, kept to show what the papers settled. The search routes are no longer needed.
+
 **Located:** Electronic Army Serial Number Merged File (RG 64, NARA AAD), indexed as **SPAENY, KENNETH D** (forename/middle transposed).
 - Serial **37732174** · inducted **29 January 1944**, **Fort Leavenworth, Kansas**
 - Private · "no branch assignment" · Component: Selectees (drafted) · Term: duration of war + 6 months
@@ -240,3 +244,47 @@ married" at Illgau, and that the family farmed there "for five generations". The
 three born there (gens 4, 5 and 6) and the page's marriage entries show three married there (gens 3,
 4 and 5). An unsupported guess about living relatives was removed from the Cailee Spaeny section
 and from this file.
+
+## December 2026 update — the family papers
+
+Source: papers photographed by Shawn, December 2026 (typed sheets, handwritten notes, a hand-drawn
+chart made between 1993 and 2011). Family account unless a record is named. The maternal families
+from the same papers are in `maternal-lineage-research.md`.
+
+**Donald's mother — Runkle/Wennet**
+- Ora Catherine (Kathryn) Runkle, b. 6 Aug 1906 Alva OK; d. 23 Jul **1973 (Find a Grave) or 1987 (family papers)** — unresolved
+- Albert Richard Runkle, b. 17 Aug 1886 Booneville MO; d. 27 Sep 1957 Los Angeles. Carpenter.
+- Catherine Ann Wennet (Runkle), b. 16 Jun 1874 Moniteau County MO; d. 22 Feb 1929 Alva OK. (12 years older than her husband — verify.)
+
+**Alberta's line — Humphrey/Sherrill**
+- Alberta J. Humphrey (Spaeny), b. 2 Feb 1929 Hoisington KS; d. 13 Aug 2013. Worked for Hutchinson National and Emprise Banks.
+- Wilbur John Humphrey, b. 19 May 1896 Raymond KS; d. 6 Dec 1970 Hutchinson. Farmer, then Missouri Pacific Railroad at Hoisington. Parents: Charles Humphrey + Mary Masters (no info).
+- Ruby Emma Sherrill (Humphrey), b. 5 Nov 1900 Morrowville KS; d. 20 May 1959 Hoisington.
+- Thomas Oliver Sherrill, b. 23 Jan 1873 Watson MO; d. 17 Aug 1940 Brownell KS. Wheat & livestock farmer. m. Agnes May Ruble, b. 26 Aug 1878 Watson MO; d. 5 Nov 1941 Brownell KS.
+- **Abner R. Sherrill**, b. 10 Jun 1845 Hickory NC; d. 9 Oct 1928 Morrowville KS. **Confederate: enlisted 1863 at "Lenora" NC (probably Lenoir, seat of Caldwell County), 58th North Carolina Infantry, under Gen. Joseph E. Johnston** [family sheet writes "Johnson"]. Odd Fellows 1876; Modern Woodmen of America 1893. Carpenter — built the first house in Morrowville KS and the first house in Brownell KS. m. Sarah Emeline Honeycutt, b. 19 Jan 1846 Hickory Tavern NC; d. 17 Jun 1939 Morrowville KS.
+  - *58th NC context:* organised July 1862 in Mitchell County from the NW mountain counties incl. Caldwell; Chickamauga (46 killed, 114 wounded), Missionary Ridge, Atlanta Campaign under Johnston, Bentonville; surrendered 26 Apr 1865. He enlisted after the regiment was formed; conscript or volunteer unknown. No outside record of his service found yet.
+
+**Discrepancies to settle**
+
+1. **Ora Runkle's death year** — 1973 (Find a Grave) vs 1987 (family papers). Same day and month.
+2. **Ernest Columbus Spaeny's birth** — family sheet 31 Oct **1895**; NYC birth registration and FamilySearch 30 Oct **1893**; headstone 31 Oct 1893.
+
+**Crest.** Whether Styger's *Wappenbuch* has a Späni entry has not been confirmed by anyone, though the
+Staatsarchiv says the book covers all the canton's old families. The September page said it was in there.
+
+**Another Späni lead.** J. P. Zwicky published an Ahnentafel for "the siblings Späni (von Innerthal)" in
+*Archiv für Schweizerische Familienkunde* — a different Späni line, possibly connectable.
+
+**Corrections that came with the update**
+
+- “Stätner” was a misreading of “Stamer.” Chief of Staff on the citation is Norman **M.** Winn. The handwritten note is at the foot of the page.
+- Distances: Illgau–Zihlschlacht about 72 km; Illgau–Hutchinson about 8,090 km; Tannroda–Swiss border about 387 km. Earlier figures were wrong.
+- Charles was 58 on the 1920 census and had remarried in 1914.
+- Removed as unsupported: Donald “born at 725 W. Commercial” (his 1946 mailing address); Charles “spent the early 1920s” in Los Angeles; most children born in Brooklyn (only Ernest's birth there is recorded); the 1850–1900 dates on Schwyz's third-highest emigration rate.
+
+**How it was merged.** The update was written against the first, single-page version of the site. Kept
+from September and earlier on 24 December, where the update had older wording: 1774 as the earliest
+documented date; the canton's population, the Balmis, road, church and cable-car details, checked in
+September against the commune and the Historical Dictionary of Switzerland; the Kroeker relationship
+labels; Henry H. Spaeny's Army record. Illgau–Hutchinson was recomputed at about 8,090 km, so the
+earlier 6,900 km was wrong. The Tannroda sentence was re-read on armydivs.com and matches.

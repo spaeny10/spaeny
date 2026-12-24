@@ -442,3 +442,56 @@ No new research.
 - Leroy Newburn "named in three obituaries": now two, Opal's and Ruby's.
 - "Three of the four obituaries" from one funeral home: now four from Elliott Mortuary (Donald 2011,
   Opal 2018, Ruby 2020, Jerry 2022). Tommy Clune Jr.'s 1973 obituary is not credited to Elliott.
+
+---
+
+## December 2026 update — the family papers
+
+Source: the same family papers (see `spaeny-lineage-research.md`). Family account unless a record is named.
+
+**Twila Kroeker's father's side — Kroeker/Werrback/Seaman**
+- Bueford Kroeker, 1916–1993, b./d. Hutchinson KS, farmer
+- Charlie Kroeker, b. 18 Jul 1891, d. 26 Feb 1948, Hutchinson. Furniture mover. m. 11 Nov 1915
+- Mary Ione Seaman, b. 18 Mar 1898, d. May 1986. Lived in Washington.
+- **Abraham Kroeker**, b. 20 May 1840 **Berlin, Germany**; d. 26 Oct 1915. **Entered the US from Germany in 1864.** Moved houses by horse before moving furniture at Hutchinson Transfer; later Hutchinson Van & Storage.
+- Christina Werrback (Kroeker), b. 15 Sep 1851, d. 18 May 1945
+- Henry H. Werrback, b. 24 May 1825 **“Stamer,” Germany** (clearly so on both the sheet and the chart; place unidentified); d. 19 Aug 1918. Family claim: "started Schlitz Brewing Co." — **contradicted by published histories**: Schlitz grew from August Krug's 1849 Milwaukee brewery, renamed for Joseph Schlitz. Check for employment or an own brewery.
+- Elizabeth Rumple (Werrback), b. 23 Dec 1833 “Stamer,” Germany; came to Hutchinson 1880; credited with **starting Hutchinson Transfer**.
+- **Ed Seaman**, d. 1928?, buried **Langdon, Kansas**; from **Ireland**. **Tombstone carver** — "made the ones on all the bridges"; **cut Abraham Kroeker's gravestone**.
+- Iona Eliza McCain (Seaman), buried in California. **Parents died on a boat coming from Wales**; raised by a family named McCain — "not sure of real name."
+
+**Twila's mother's side — Newburn/Hamilton/Clune/Doty**
+- Opal Newburn (Kroeker), b. 1923 Hutchinson KS. Farmer, cake decorator.
+- Leroy Walter Newburn, b. 15 Nov 1900 Ellsworth KS; came to Hutchinson 1912; d. 10 Sep 1972
+- Viola Mae Clune (Newburn), b. 30 May 1903; d. 21 Mar 1980 Hutchinson. **Parents died; raised by Thomas Clune & Sima Doty** (the chart puts them in her parents' place; relationship not stated)
+- Ira Otis Newburn, b. 11 Mar 1880 Deerfield KS; d. Aug 1950. Carpenter by trade.
+- Alice Hamilton (Newburn), b. 21 Feb 1885; d. 3 May 1965. Worked at Richard-Sheble Candy.
+- Frances Julius Newburn (England) + Mary Elizabeth Hull (England; "Penn. Dutch"; worked in oil fields)
+- Frances Hamilton (England) + Francis Holt (England; **started Hamilton Roofing**)
+- Thomas Charles Clune, from New York City, farmer + Sima Matilda Doty, b. 15 Sep 1875
+- John Doty (English) + Ruth Ann Glospy
+
+**Cemetery matches**, read again on interment.net, 24 December 2026:
+
+- Eastside, Hutchinson: "Kroeker, Abraham, b. 1845, d. 1915, (same stone with Rosa)"; "Kroeker, Rosa,
+  b. 1851, d. 1945, his wife"; "Kroeker, Henry, b. 1880, d. 1945"; "Kroeker, Rose, b. Jul 30 1876,
+  d. Aug 21 1905, daughter of A. & R."; "Newburn, Ira Otis, b. Mar 11 1878, d. Aug 18 1952, father".
+- Maple Hill, Langdon: "Seaman, Edward M., b. Jun 28 1860, d. Jan 1 1937" — probably Ed Seaman.
+
+**What changed on the page**
+
+- **Gen 1** regraded tree-only → partly sourced, on the Eastside transcription (dates fit; 1840 vs 1845 does not).
+- **Gen 2** stays tree-only: the papers and the trees agree on the people, but no record has been seen.
+- **Earliest date:** the headline is now 1845, Abraham's year on the stone. It was 1860, Thomas Clune's birth.
+- **The Mennonite question stays open.** Berlin and 1864 are the family's account. They point away from
+  the 1874 migration. The 1880 census is still the test.
+
+**Discrepancies to settle**
+
+1. Abraham b. 1840 (papers) or 1845 (stone). Wife "Christina" (papers), "Rosa" (stone), "Johanna Rosina" (trees).
+2. Charlie d. 26 Feb 1948 (papers) or 21 Feb (trees). His wife Mary **Ione** (papers) or Mary **Emma** (trees).
+3. Viola Clune: raised by Thomas Clune and Sima Doty after her parents died (papers), or their daughter
+   (Tommy Clune's 1973 obituary lists her as a sister).
+4. Ira Newburn 1880–1950 (papers) or 1878–1952 (stone). Ed Seaman d. "1928?" (papers) or 1937 (stone).
+5. Henry Werrback "started Schlitz Brewing Co." (papers) — contradicted by published brewery histories.
+6. Sina M. Clune is "Sima Matilda Doty", b. 1875, in the papers; the stone has Sina M., b. 1871.

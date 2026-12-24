@@ -21,13 +21,14 @@ public/
   assets/
     site.css            the whole design system, shared by every page
     site.js             shared behaviour (evidence filter, section nav)
-  img/                  photographs, once the family sends some
+  img/                  photographs and scanned papers
 templates/
   line-page.html        skeleton for a further line's page (never served)
 research/
   README.md             the research index and the standard every line is held to
   spaeny-lineage-research.md    evidence base for the paternal line
   maternal-lineage-research.md  evidence base for the maternal Kroeker line
+  donald-spaeny-service-record.md  Donald's WWII record, transcribed from his papers
 server.js               tiny zero-dependency static server
 CLAUDE.md               instructions for Claude Code when editing this project
 ```
@@ -102,11 +103,11 @@ Each line's page carries its own research plan, ranked by effort against payoff.
 would move things furthest:
 
 - **Bueford Kroeker's obituary, May 1993, in the *Hutchinson News*.** It should name his
-  parents and turn generation 2 (Charles and Mary Emma) from a submitted tree into sourced fact. The
+  parents and turn generation 2 (Charlie and Mary Seaman) from a submitted tree into sourced fact. The
   single most valuable missing document on either line.
-- **Donald Spaeny's WD AGO 53-55 discharge certificate.** Boxes 32 and 33 name his campaigns and
-  medals — the question the paternal line still cannot answer, because the master copy almost
-  certainly burned in St. Louis in 1973. Ask the family before any archive.
+- **The 355th Infantry's morning reports, NARA College Park.** Donald's own papers now document his
+  unit, campaigns and Bronze Star. The reports would show where Company M was on 4 April 1945, the day
+  his battalion is reported at Ohrdruf.
 
 And on the Kroeker side there is a deadline of a kind: seven of Bueford and Opal's ten children
 were living in Hutchinson in 2018. That line's memory is still in people who can be phoned.
@@ -126,7 +127,7 @@ Claude Code knows this sequence; `CLAUDE.md` spells out the editorial rules that
 Useful prompts:
 
 - "Aunt Reja sent a photo of Grandpa Donald in uniform — add it to the war section with her as the source."
-- "The discharge paper arrived. Box 32 says … and box 33 says … — update Donald's section and the research plan."
+- "Dad remembers Grandpa saying … about Austria — add it to Donald's section with him as the source."
 - "Bueford's 1993 obituary names his parents as … — update the Kroeker line and re-grade generation 2."
 - "The Staatsarchiv Schwyz sent the Späni arms. Here's the blazon: … Replace the placeholder shield."
 

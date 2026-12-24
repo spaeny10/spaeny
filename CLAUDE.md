@@ -14,7 +14,7 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
   the evidence standard, and carries the contribute section. Add each new line here.
 - `public/lines/spaeny.html` — the paternal Späni–Spaeny line. One long self-contained page.
 - `public/lines/kroeker.html` — the maternal Kroeker line. Deliberately shorter: it is five
-  generations deep, the top two on submitted trees only, and it says so. **Do not pad it to match
+  generations deep, the top two on trees, family papers and one headstone transcription, and it says so. **Do not pad it to match
   the paternal page.**
 - `public/lines/<surname>.html` — where each further line goes. `/<surname>` routes to it
   automatically; no server change needed.
@@ -41,11 +41,17 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
    don't call a tree-only date "firm".
 3. **"Probably" means probably.** Several graves are labelled "probably his wife" etc. Do not
    remove the hedge without a source.
-4. **Donald's WWII service:** the induction record (serial 37732174, 29 Jan 1944, Fort
-   Leavenworth) is documented. Unit, theatre, campaigns and medals are NOT. Do not add any until
-   the WD AGO 53-55 discharge form or an equivalent record is in hand.
-5. **The Späni coat of arms:** exists in Styger's *Wappenbuch des Kantons Schwyz* (1936); the
-   blazon has not been obtained. Do not draw or describe one until the Staatsarchiv Schwyz copy
+4. **Donald's WWII service is documented from his own papers** — PFC, Company M, 3rd Bn, 355th
+   Infantry, 89th Infantry Division; serial 37732174; Rhineland and Central Europe; Combat Infantryman
+   Badge; Bronze Star for Tannroda, 12 April 1945. Read `research/donald-spaeny-service-record.md` first.
+   Two things are not established and are labelled so on the page: whether he personally saw
+   **Ohrdruf**, and his time with the **42nd Division at Le Havre**, which rests on his own account
+   and does not fit that division's published movements. Do not harden either.
+   **Two documents stay unpublished** unless Shawn asks: the separation form (signature, thumbprint)
+   and the Veteran History form (home address, telephone). In `medals.jpg` the signature and
+   thumbprint are blurred; never replace it with the raw photo.
+5. **The Späni coat of arms:** should be in Styger's *Wappenbuch des Kantons Schwyz* (1936),
+   but nobody has confirmed the entry. Do not draw or describe one until the Staatsarchiv Schwyz copy
    arrives (afk@sz.ch). When it does, replace the dashed placeholder shield in `#crest`.
 6. **Living people stay thin.** Names and towns only for Gen 10–11 and living relatives.
 7. **Both lines are held to the same standard.** A well-documented paternal line must not lend
@@ -61,9 +67,13 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
    **Butler County in 1880** (no Mennonite settlement), in Hutchinson *city* in 1900/1910, the
    mother was **Johanna Rosina Werrbach** (south-west German naming; Werbach is a Baden town),
    the six children have ordinary German-American names, and the line was Baptist. The page
-   states both sides. **The 1880 Butler County census settles it** — do not resolve the question
+   states both sides. The family papers (Dec 2026) say he was born in Berlin and
+   arrived in 1864, which also leans against. **The 1880 Butler County census settles it** — do not resolve the question
    on the page without that record or an equivalent. See rule 1.
-10. **Numbers on the page must match the page.** If you add or remove a grave, a generation or a
+10. **The family papers are the family's account, not records.** Dates in `#branches` (paternal page)
+   and `#papers` (Kroeker page) come from them. Where a stone or obituary disagrees, show both. “Stamer”
+   is the spelling in the papers; do not “correct” it.
+11. **Numbers on the page must match the page.** If you add or remove a grave, a generation or a
    cemetery, update the counts in the masthead stats, the section intros and the hub door.
 
 ## Common tasks
@@ -74,7 +84,7 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
   `.linebar` switcher at the top of **every** line page.
 - **Work the Kroeker line.** Its next steps are documentary, not editorial: **the 1880 federal
   census for Butler County** (Abraham and Johanna's birthplaces — decides the Mennonite question)
-  and **Bueford Kroeker's May 1993 obituary** (confirms two tree-only generations). Both need a
+  and **Bueford Kroeker's May 1993 obituary** (should name his parents, generation 2). Both need a
   FamilySearch or newspaper-archive login, which is why they were not reached from here. Note
   that Ancestry, Geni, FamilySearch, Find a Grave and the Bethel College wiki all block direct
   page retrieval; funeral-home sites and interment.net do not.
@@ -84,7 +94,7 @@ join at the 1975 marriage of Michael Craig Spaeny and Twila May Kroeker.
 - **Add a photograph:** put the file in `public/img/`, reference it as `/img/<name>`, add a
   caption with who/when/where and who supplied it. Keep files under ~500 KB (resize first).
 - **Update the memorial register:** rows live in `#graves`, grouped by cemetery. Each row has a
-  Find a Grave memorial id link. Plot fields show `—` when unknown. Then fix the counts (rule 9).
+  Find a Grave memorial id link. Plot fields show `—` when unknown. Then fix the counts (rule 11).
 - **Change the contact address:** it appears in `#contribute` on the hub and on each line page.
 
 ## Design system (don't fight it)
